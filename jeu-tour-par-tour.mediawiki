@@ -1,1 +1,3 @@
 Un jeu tour par tour est un jeu qui ne contient aucune simultanéité entre les [[joueurs|joueur]]. Dans un état donné du jeu, un et un seul joueur peut effectuer un [[coup|coup]]. C'est le fait de jouer un [[coup|coup]] qui va permettre d'atteindre un autre état du jeu et ainsi de changer ou non de [[joueur|joueur]].
+
+Par facilité de langage sur ce wiki, nous utiliserons le mot "jeu" comme parlant effectivement de jeu tour par tour.
