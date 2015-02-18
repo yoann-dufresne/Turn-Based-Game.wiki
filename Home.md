@@ -7,4 +7,4 @@ Ce projet à pour but de créer une plateforme générique Java permettant d'ins
 
 ## Serveur de jeu
 
-## Classification des jeux et simplifications
+## Classification des jeux
